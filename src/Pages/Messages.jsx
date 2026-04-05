@@ -3,7 +3,7 @@ import { useMessages } from "../Context/MessageContext";
 import { signOut } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
-import { auth } from "../Components/firebase";
+import { auth } from "../firebase";
 
 const MessagesPage = () => {
   const { messages } = useMessages();
