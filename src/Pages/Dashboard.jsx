@@ -137,7 +137,7 @@ const Dashboard = () => {
          <h1 className="text-green-800 text-[19px] ml-2 ">Courses</h1>
          <div className="flex flex-row">
          <h1 className="text-green-800 text-3xl ml-2  font-bold">90</h1>
-         <img className="w-40 h-24 pb-1 " src="src/assets/Graph__2_-removebg-preview.png" alt="" />
+         <img className="w-40 h-24 pb-1 " src="/src/assets/Graph__2_-removebg-preview.png" alt="" />
          </div>
           </div>
 
@@ -145,7 +145,7 @@ const Dashboard = () => {
           <h1 className="text-green-800 text-[19px] ml-2 "> Assigned Courses</h1>
          <div className="flex flex-row">
          <h1 className="text-green-800 text-3xl ml-2  font-bold">06</h1>
-         <img className="w-40 h-24 pb-1 " src="src/assets/lines__2_-removebg-preview.png" alt="" />
+         <img className="w-40 h-24 pb-1 " src="/src/assets/lines__2_-removebg-preview.png" alt="" />
          </div>
           </div>
           </div>

@@ -180,7 +180,7 @@ const LiveClass = () => {
         <div className="flex flex-row mt-4 h-10 mx-4 rounded-sm shadow-sm bg-gray-50">
           <img
             className="p-2"
-            src="src/assets/search_24dp_999999_FILL0_wght500_GRAD0_opsz24.png"
+            src="/src/assets/search_24dp_999999_FILL0_wght500_GRAD0_opsz24.png"
             alt=""
           />
           <span className="text-gray-500 mt-1">Search here..</span>
@@ -199,7 +199,7 @@ const LiveClass = () => {
           <div className="flex items-start space-x-3">
             <img
               className="w-10 h-10 rounded-full"
-              src="src/assets/female-2835524_1280.jpg"
+              src="/src/assets/female-2835524_1280.jpg"
               alt=""
             />
             <div>
@@ -213,7 +213,7 @@ const LiveClass = () => {
           <div className="flex items-start space-x-3">
             <img
               className="w-10 h-10 rounded-full"
-              src="src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg"
+              src="/src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg"
               alt=""
             />
             <div>

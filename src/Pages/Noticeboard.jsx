@@ -6,28 +6,28 @@ const NoticeBoard = () => {
   const notices = [
     {
       id: 1,
-      img: "src/assets/bird-8788491_1280.jpg",
+      img: "/src/assets/bird-8788491_1280.jpg",
       title: "Virtual stem club for Gr-5 with Destination Exploration",
       desc: "The class of 2021-summer of the department of Graphic Design will be started from 11 July,2021. Class routine: Routine Summer-21.",
       time: "WED, FEB 24, 2021, 12.00pm - 1.00pm",
     },
     {
       id: 2,
-      img: "src/assets/2nd img.png",
+      img: "/src/assets/2nd img.png",
       title: "Art Now series present Catherine Burgess",
       desc: "The class of 2021-summer of the department of Graphic Design will be started from 11 July,2021. Class routine: Routine Summer-21.",
       time: "THU, FEB 25, 2021, 11.00am - 12.00pm",
     },
     {
       id: 3,
-      img: "src/assets/288408911.jpg",
+      img: "/src/assets/288408911.jpg",
       title: "Virtual stem club for Gr-5 with Destination Exploration",
       desc: "The class of 2021-summer of the department of Graphic Design will be started from 11 July,2021. Class routine: Routine Summer-21.",
       time: "FRI, MAR 5, 2021, 2.00pm - 3.00pm",
     },
     {
       id: 4,
-      img: "src/assets/images.jfif",
+      img: "/src/assets/images.jfif",
       title: "Virtual stem club for Gr-5 with Destination Exploration",
       desc: "The class of 2021-summer of the department of Graphic Design will be started from 11 July,2021. Class routine: Routine Summer-21.",
       time: "SAT, MAR 8, 2021, 10.00am - 1.00pm",
@@ -200,7 +200,7 @@ const NoticeBoard = () => {
         <h1 className="text-lg font-semibold  ml-5 mt-3 text-green-800">Notice Board</h1>
         <div className="flex flex-col ml-2 gap-3 p-3">
           <div className="w-[340px] h-15 flex flex-row gap-2 rounded-sm shadow-sm bg-white">
-            <img className="w-12 h-11 rounded-sm m-2 " src="src/assets/bird-8788491_1280.jpg" alt="" />
+            <img className="w-12 h-11 rounded-sm m-2 " src="/src/assets/bird-8788491_1280.jpg" alt="" />
             <div className="flex flex-col">
             <p className="text-sm w-[200px] font-semibold text-green-800 ">
               Virtual stem club for Gr-5 with Destination Exploration</p>
@@ -211,7 +211,7 @@ const NoticeBoard = () => {
           </div>
 
            <div className="w-[340px] flex flex-row gap-2 h-15 rounded-sm shadow-sm bg-white">
-             <img className="w-12 h-11 rounded-sm m-2 " src="src/assets/288408911.jpg" alt="" />
+             <img className="w-12 h-11 rounded-sm m-2 " src="/src/assets/288408911.jpg" alt="" />
             <div className="flex flex-col">
             <p className="text-sm w-[250px] font-semibold text-green-800 ">
               Art Now series present Catherine Burgess </p>
@@ -222,7 +222,7 @@ const NoticeBoard = () => {
           </div>
 
            <div className="w-[340px] h-15 flex flex-row gap-2 rounded-sm shadow-sm bg-white">
-            <img className="w-12 h-11 rounded-sm m-2 " src="src/assets/images.jfif" alt="" />
+            <img className="w-12 h-11 rounded-sm m-2 " src="/src/assets/images.jfif" alt="" />
             <div className="flex flex-col">
             <p className="text-sm w-[200px] font-semibold text-green-800  ">
               Virtual stem club for Gr-5 with Destination Exploration</p>

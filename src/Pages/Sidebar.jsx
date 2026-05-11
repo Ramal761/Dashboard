@@ -1,20 +1,25 @@
 import { Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import logo from "../assets/mark-space-academy-logos-removebg-preview.png";
+import dashboardIcon from "../assets/dashboard_24dp_666666_FILL0_wght200_GRAD0_opsz24.png";
+
+
 const Sidebar=()=>{
     return(
         <>
       <div className="w-[15%] h-full">
          <img
           className="w-44 h-20 pl-8"
-          src="src/assets/mark-space-academy-logos-removebg-preview.png"
-          alt="Mark Space Academy Logo"
-        />
+           src={logo} alt="Logo" />
+
+    
 
         <div className="flex flex-col ml-4 ">
           <Link to="/dashboard"
            className="flex flex-row p-4 mt-2 gap-2">
-          <img src="src/assets/dashboard_24dp_666666_FILL0_wght200_GRAD0_opsz24.png" alt="" />
+          <img src={dashboardIcon} alt="" />
+
             <h1 className="text-gray-500 text-[17px]  hover:text-green-600">Dashboard</h1>
           </Link>
            <Link 

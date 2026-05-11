@@ -17,30 +17,30 @@ const Course=()=>{
             <div className="flex-flex-col">
                 <div className="flex flex-row gap-5 justify-center mt-16" >
                     <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/Courses.png" alt="" />
+                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/Courses.png" alt="" />
                         <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>
                     </div>
                        <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/2nd img.png" alt="" />
+                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/2nd img.png" alt="" />
                         <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>
                     </div>
                 </div>
 
                  <div className="flex flex-row gap-5 justify-center mt-6" >
                    <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                     <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/3rd.png" alt="" />
+                     <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/3rd.png" alt="" />
                      <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>                    </div>
                         <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/4th.png" alt="" />
+                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/4th.png" alt="" />
                         <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>                    </div>
                 </div>
 
                  <div className="flex flex-row gap-5 justify-center mt-6" >
                        <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/5th.png" alt="" />
+                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/5th.png" alt="" />
                         <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>                    </div>
                       <div className="w-[300px] flex flex-col h-50 pl-4 rounded-sm bg-white shadow-sm">
-                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="src/assets/6th.png" alt="" />
+                        <img className="w-[270px]  rounded-lg mt-2 h-32" src="/src/assets/6th.png" alt="" />
                         <p className="text-sm font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>
                      </div>
                 </div>
@@ -53,10 +53,10 @@ const Course=()=>{
         <div className="w-[25%]">
             <div className="flex flex-col ml-10">
             <div className="w-80 flex flex-row  mt-4 h-10 rounded-sm shadow-sm bg-white">
-              <img className="p-2" src="src/assets/search_24dp_999999_FILL0_wght500_GRAD0_opsz24.png" alt="" />
+              <img className="p-2" src="/src/assets/search_24dp_999999_FILL0_wght500_GRAD0_opsz24.png" alt="" />
               <span className="text-gray-500 mt-2">Search here..</span>
             </div>
-            <img className="w-[350px]  rounded-lg mt-8 h-52 " src="src/assets/Courses.png" alt="" />
+            <img className="w-[350px]  rounded-lg mt-8 h-52 " src="/src/assets/Courses.png" alt="" />
             <p className="text-xl font-semibold mt-2 text-green-800 ">Culivative Calm and Creativtiy with Fun Drawing Projects</p>
           <p className="text-sm mt-1 text-gray-400 ">You can mention specific subjects like animals or landscapes, your preferred medium like watercolors or pencils. 
          </p>

@@ -12,7 +12,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-    image: "src/assets/profile.jpg",
+    image: "/src/assets/profile.jpg",
   },
   {
     id: "2021134076",
@@ -23,7 +23,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-   image: "src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",
+   image: "/src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",
   },
   {
     id: "2021134075",
@@ -34,7 +34,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Rahman Chowdhury",
-   image: "src/assets/profile.jpg",
+   image: "/src/assets/profile.jpg",
   },
   {
     id: "2021134073",
@@ -45,7 +45,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-    image: "src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg",
+    image: "/src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg",
   },
   {
     id: "2021134076",
@@ -56,7 +56,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-   image: "src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",  
+   image: "/src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",  
   },
   {
     id: "2021134075",
@@ -67,7 +67,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Rahman Chowdhury",
-   image: "src/assets/profile.jpg",
+   image: "/src/assets/profile.jpg",
   },
   {
     id: "2021134073",
@@ -78,7 +78,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-    image: "src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg",
+    image: "/src/assets/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg",
   },
   {
     id: "2021134076",
@@ -89,7 +89,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Nayeem Ahmed Chowdhury",
-   image: "src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",     
+   image: "/src/assets/pngtree-an-attractive-young-indian-woman-wearing-glasses-smiling-and-holding-books-image_17162978.jpg",     
   },
   {
     id: "2021134075",
@@ -100,7 +100,7 @@ const students = [
     cgpa: "3.80 (A)",
     batch: "2010-2011",
     father: "Rahman Chowdhury",
-   image: "src/assets/profile.jpg",
+   image: "/src/assets/profile.jpg",
   },
 ];
 
